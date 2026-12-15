@@ -1,0 +1,17 @@
+﻿<!doctype html><html lang="en"><head><meta charset="utf-8"><title>AURUM Nº 01 — Eau de Parfum</title><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{box-sizing:border-box}body{background:#201811;color:#f7ebd7;margin:0;font:15px/1.6 Arial,sans-serif}a,button{color:inherit;text-decoration:none}a:hover,button:hover{color:white}header,footer,nav{display:flex;align-items:center;justify-content:space-between}header,footer{padding:22px 5vw;font-size:13px}header{border-bottom:1px solid #ffffff33}strong{font:25px Georgia,serif;letter-spacing:.22em}main{display:grid;grid-template-columns:52% 48%;align-items:center}img{width:100%;display:block}article{padding:6vw}small,summary,button{font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.18em}small{color:#e6b77f}h1{font:normal clamp(54px,7vw,130px)/.97 Georgia,serif;letter-spacing:-.06em;margin:25px 0}p{max-width:38ch;color:#dccdbc}details{border-block:1px solid #ffffff33;padding:18px 0;margin:30px 0}summary,button{cursor:pointer}button{padding:10px 0;border:none;border-bottom:1px solid transparent;background:none;letter-spacing:.1em;line-height:1.4}button[aria-pressed=true]{border-color:#e6b77f;color:#e6b77f}nav{flex-wrap:wrap;gap:10px}footer{border-top:1px solid #ffffff33;color:#cebcaa}figure{margin:0}figure img{aspect-ratio:1}
+@media(max-width:800px){main{display:block}article{padding:32px 6vw}strong{font-size:18px}footer{font-size:11px}header{padding:16px 5vw}button{font-size:10px}}
+</style></head><body>
+<header><a href="./" data-ru="← Все проекты">← Portfolio</a><strong>AURUM</strong><span>01 / 50 ML</span></header>
+<main><figure><img src="media/aurum-hero.jpg" alt="AURUM Nº 01"></figure>
+<article><small>Eau de parfum &nbsp; / &nbsp; Nº 01</small><h1 data-ru="Янтарь и кедр">Amber &amp; Cedar</h1>
+<p data-ru="Сначала терпкая цедра бергамота. Затем сухое тепло кедра и мягкий янтарный шлейф.">A sharp twist of bergamot gives way to dry cedarwood. Soft amber lingers close to the skin.</p>
+<details><summary data-ru="Дизайн флакона">The bottle</summary><p data-ru="Толстое стекло ловит свет по краям. Тонкая золотая линия на этикетке повторяет окантовку рифлёной крышки.">A heavy glass base catches the light at its edges. A fine gold line around the label echoes the rim of the fluted cap.</p></details>
+<nav><button aria-pressed="true" data-ru="Общий вид">Perspective</button><button aria-pressed="false" data-ru="Анфас">Front</button><button aria-pressed="false" data-ru="Детали">Detail</button></nav></article></main>
+<footer><span data-ru="Концепт аромата · Алекс">Fragrance concept by Alex Studio</span><a href="./#contact" data-ru="Обсудить дизайн ↗">Design inquiries ↗</a></footer>
+<script>
+if(location.search==='?ru'){document.documentElement.lang='ru';document.querySelectorAll('[data-ru]').forEach(el=>el.textContent=el.dataset.ru);document.querySelectorAll('a').forEach(a=>a.search='?ru')}
+const buttons=document.querySelectorAll('button'),image=document.querySelector('img')
+buttons.forEach((btn,i)=>btn.onclick=()=>{image.src='media/aurum-'+['hero','front','detail'][i]+'.jpg';image.alt='AURUM · '+btn.textContent;buttons.forEach(b=>b.setAttribute('aria-pressed',b===btn))})
+</script></body></html>
